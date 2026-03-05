@@ -1,0 +1,21 @@
+# Implementation Plan: Add or Update on Import
+
+## Phase 1: Backend Add/Update Logic
+- [ ] Task: Update the `IUnitOfWork` and `IRepository` interfaces (or specific profile repository) if needed to support efficient bulk updates or existence checks.
+- [ ] Task: Refactor `ProfilesController.Upload` to separate incoming DTOs into "new" (no ID or ID not in DB) and "existing" (ID matches DB).
+- [ ] Task: Implement logic to update existing database records with the values from the corresponding "existing" DTOs.
+- [ ] Task: Modify the `Upload` endpoint's return object to include both `addedCount` and `updatedCount`.
+- [ ] Task: Write failing unit tests for the `Upload` endpoint covering pure add, pure update, and mixed scenarios (TDD - Red Phase).
+- [ ] Task: Implement the refactored logic and ensure all unit tests pass (TDD - Green Phase).
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Backend Add/Update Logic' (Protocol in workflow.md)
+
+## Phase 2: Frontend UI Updates
+- [ ] Task: Update the API response interface/type in the frontend to expect `addedCount` and `updatedCount` instead of just `count`.
+- [ ] Task: Modify `FileUpload.tsx` to handle the new response format and construct a detailed success message.
+- [ ] Task: Write failing unit tests for the `FileUpload` component simulating the new Add/Update response (TDD - Red Phase).
+- [ ] Task: Implement the UI changes and ensure component tests pass (TDD - Green Phase).
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: Frontend UI Updates' (Protocol in workflow.md)
+
+## Phase 3: Integration and End-to-End Testing
+- [ ] Task: Update existing integration tests (e.g., in `IntegrationTests.cs`) to reflect the new API response and verify the Add/Update behavior against an in-memory database.
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Integration and End-to-End Testing' (Protocol in workflow.md)
