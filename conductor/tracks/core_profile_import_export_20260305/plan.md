@@ -5,7 +5,7 @@
     - [ ] Create a new ASP.NET Core Web API project.
     - [ ] Initialize a React project (using Vite) within the solution.
     - [ ] Configure proxy for React to communicate with the API.
-- [~] Task: Set up Database and Entity Framework Core
+- [x] Task: Set up Database and Entity Framework Core [047ee18]
     - [ ] Define the `Profile` data model based on the DTO.
     - [ ] Create the `DbContext` and configure the connection string for SQL Server (LocalDB).
     - [ ] Implement the Unit of Work and Repository patterns.
