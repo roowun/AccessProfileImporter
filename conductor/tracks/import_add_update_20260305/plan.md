@@ -1,13 +1,13 @@
 # Implementation Plan: Add or Update on Import
 
-## Phase 1: Backend Add/Update Logic
+## Phase 1: Backend Add/Update Logic [checkpoint: efeeb1d]
 - [x] Task: Update the `IUnitOfWork` and `IRepository` interfaces (or specific profile repository) if needed to support efficient bulk updates or existence checks. 3342396
 - [x] Task: Refactor `ProfilesController.Upload` to separate incoming DTOs into "new" (no ID or ID not in DB) and "existing" (ID matches DB). 35e1269
 - [x] Task: Implement logic to update existing database records with the values from the corresponding "existing" DTOs. 35e1269
 - [x] Task: Modify the `Upload` endpoint's return object to include both `addedCount` and `updatedCount`. 35e1269
 - [x] Task: Write failing unit tests for the `Upload` endpoint covering pure add, pure update, and mixed scenarios (TDD - Red Phase). 3342396
 - [x] Task: Implement the refactored logic and ensure all unit tests pass (TDD - Green Phase). 35e1269
-- [~] Task: Conductor - User Manual Verification 'Phase 1: Backend Add/Update Logic' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 1: Backend Add/Update Logic' (Protocol in workflow.md) efeeb1d
 
 ## Phase 2: Frontend UI Updates
 - [ ] Task: Update the API response interface/type in the frontend to expect `addedCount` and `updatedCount` instead of just `count`.
