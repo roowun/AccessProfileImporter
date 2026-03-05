@@ -35,6 +35,6 @@ AccessProfileImporter is a specialized C# web application designed for technical
 - **Framework:** ASP.NET Core (Latest)
 - **ORM:** Entity Framework Core
 - **Database:** SQL Server
-- **Excel Library:** ClosedXML or EPPlus
+- **Excel Library:** exceljs (Client-side parsing), ClosedXML (Server-side generation)
 - **Mapper:** AutoMapper
 - **Patterns:** Unit of Work, Repository (implied by UoW)
