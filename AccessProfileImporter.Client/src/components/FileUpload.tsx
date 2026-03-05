@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { parseExcelFile } from '../utils/excelParser';
 
 const FileUpload: React.FC = () => {
   const [file, setFile] = useState<File | null>(null);
@@ -18,15 +19,34 @@ const FileUpload: React.FC = () => {
     }
 
     setIsUploading(true);
-    setStatus('Uploading...');
-
-    const formData = new FormData();
-    formData.append('file', file);
+    setStatus('Parsing Excel file...');
 
     try {
+      const buffer = await file.arrayBuffer();
+      const dtos = await parseExcelFile(buffer);
+
+      if (dtos.length === 0) {
+        setStatus('No valid data found in the Excel file.');
+        setIsUploading(false);
+        return;
+      }
+
+      // Basic client-side validation
+      const invalidRows = dtos.filter(d => !d.name || !d.profileId);
+      if (invalidRows.length > 0) {
+        setStatus(`Validation failed: ${invalidRows.length} rows are missing required fields (Name or ProfileId).`);
+        setIsUploading(false);
+        return;
+      }
+
+      setStatus('Uploading data...');
+
       const response = await fetch('/api/profiles/upload', {
         method: 'POST',
-        body: formData,
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(dtos),
       });
 
       if (response.ok) {
