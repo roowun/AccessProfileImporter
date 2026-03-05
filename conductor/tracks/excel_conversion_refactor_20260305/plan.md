@@ -1,11 +1,11 @@
 # Implementation Plan: Client-Side Excel Conversion and DTO Upload
 
-## Phase 1: Frontend Setup and Library Integration
+## Phase 1: Frontend Setup and Library Integration [checkpoint: 970c6b5]
 - [x] Task: Install `exceljs` library in the React project. 2bb5d8b
 - [x] Task: Create a new utility function for Excel parsing using `exceljs` in the frontend. f2354d3
 - [x] Task: Write unit tests for the Excel parsing utility function (TDD - Red Phase). f2354d3
 - [x] Task: Implement the Excel parsing utility function (TDD - Green Phase). f2354d3
-- [ ] Task: Conductor - User Manual Verification 'Phase 1: Frontend Setup and Library Integration' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 1: Frontend Setup and Library Integration' (Protocol in workflow.md) 970c6b5
 
 ## Phase 2: Backend Refactoring for DTO-based Upload
 - [ ] Task: Refactor `ProfilesController.Upload` to accept `IEnumerable<ProfileExcelDto>`.
