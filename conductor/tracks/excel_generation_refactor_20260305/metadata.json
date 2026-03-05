@@ -1,0 +1,8 @@
+{
+  "track_id": "excel_generation_refactor_20260305",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-03-05T16:40:00Z",
+  "updated_at": "2026-03-05T16:40:00Z",
+  "description": "Now do the same for the download, let the controller send the dto to the react app, and let the react app export to excel using ExcelJs. Clean up and remove the ExcelService files in the api project that should no longer be needed"
+}

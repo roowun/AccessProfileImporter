@@ -1,0 +1,28 @@
+# Implementation Plan: Client-Side Excel Generation and Backend Cleanup
+
+## Phase 1: Backend Refactoring for JSON Export
+- [ ] Task: Refactor `ProfilesController.Download` to return `IEnumerable<ProfileExcelDto>` as JSON.
+- [ ] Task: Write failing unit tests for the refactored `Download` endpoint (TDD - Red Phase).
+- [ ] Task: Implement the refactored logic and ensure tests pass (TDD - Green Phase).
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Backend Refactoring for JSON Export' (Protocol in workflow.md)
+
+## Phase 2: Frontend Implementation using ExcelJS
+- [ ] Task: Implement the client-side Excel generation utility using `exceljs` in `DownloadDashboard.tsx` or a new utility.
+- [ ] Task: Update the `DownloadDashboard.tsx` component to fetch JSON and trigger the export.
+- [ ] Task: Implement a loading spinner and success notification for the export process.
+- [ ] Task: Write failing unit tests for the updated `DownloadDashboard` component (TDD - Red Phase).
+- [ ] Task: Implement the component changes and ensure tests pass (TDD - Green Phase).
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: Frontend Implementation using ExcelJS' (Protocol in workflow.md)
+
+## Phase 3: Cleanup and Dependency Removal
+- [ ] Task: Delete `ExcelService.cs` and `IExcelService.cs` from the backend project.
+- [ ] Task: Remove the `ClosedXML` NuGet package from the `AccessProfileImporter.Api.csproj`.
+- [ ] Task: Remove any remaining references to server-side Excel processing in the backend.
+- [ ] Task: Write unit tests to ensure the application still functions correctly without the deleted services (TDD - Red Phase).
+- [ ] Task: Implement any remaining cleanup and ensure all tests pass (TDD - Green Phase).
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Cleanup and Dependency Removal' (Protocol in workflow.md)
+
+## Phase 4: Final Integration Testing
+- [ ] Task: Run full integration tests to verify the end-to-end flow from database to Excel file download.
+- [ ] Task: Perform a final refactoring of shared DTO definitions between frontend and backend.
+- [ ] Task: Conductor - User Manual Verification 'Phase 4: Final Integration Testing' (Protocol in workflow.md)
