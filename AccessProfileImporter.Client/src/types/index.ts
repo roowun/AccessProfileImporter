@@ -1,4 +1,4 @@
-export interface ProfileExcelDto {
+export type ProfileExcelDto = {
   id?: number;
   name: string;
   description: string;

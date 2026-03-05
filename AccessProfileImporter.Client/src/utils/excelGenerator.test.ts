@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { generateExcelFile } from './excelGenerator';
-import { ProfileExcelDto } from '../types';
+import type { ProfileExcelDto } from '../types';
 import ExcelJS from 'exceljs';
 
 describe('excelGenerator', () => {

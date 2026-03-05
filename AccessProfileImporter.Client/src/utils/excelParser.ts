@@ -1,5 +1,5 @@
 import ExcelJS from 'exceljs';
-import { ProfileExcelDto } from '../types';
+import type { ProfileExcelDto } from '../types';
 
 export const parseExcelFile = async (data: Buffer | ArrayBuffer): Promise<ProfileExcelDto[]> => {
   const workbook = new ExcelJS.Workbook();
