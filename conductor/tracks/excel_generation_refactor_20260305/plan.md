@@ -1,10 +1,10 @@
 # Implementation Plan: Client-Side Excel Generation and Backend Cleanup
 
-## Phase 1: Backend Refactoring for JSON Export
+## Phase 1: Backend Refactoring for JSON Export [checkpoint: 15b8612]
 - [x] Task: Refactor `ProfilesController.Download` to return `IEnumerable<ProfileExcelDto>` as JSON. 63293c0
 - [x] Task: Write failing unit tests for the refactored `Download` endpoint (TDD - Red Phase). 223c0d7
 - [x] Task: Implement the refactored logic and ensure tests pass (TDD - Green Phase). 63293c0
-- [ ] Task: Conductor - User Manual Verification 'Phase 1: Backend Refactoring for JSON Export' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 1: Backend Refactoring for JSON Export' (Protocol in workflow.md) 15b8612
 
 ## Phase 2: Frontend Implementation using ExcelJS
 - [ ] Task: Implement the client-side Excel generation utility using `exceljs` in `DownloadDashboard.tsx` or a new utility.
