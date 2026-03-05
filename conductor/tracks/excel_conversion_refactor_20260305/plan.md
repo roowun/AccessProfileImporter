@@ -1,0 +1,29 @@
+# Implementation Plan: Client-Side Excel Conversion and DTO Upload
+
+## Phase 1: Frontend Setup and Library Integration
+- [ ] Task: Install `exceljs` library in the React project.
+- [ ] Task: Create a new utility function for Excel parsing using `exceljs` in the frontend.
+- [ ] Task: Write unit tests for the Excel parsing utility function (TDD - Red Phase).
+- [ ] Task: Implement the Excel parsing utility function (TDD - Green Phase).
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Frontend Setup and Library Integration' (Protocol in workflow.md)
+
+## Phase 2: Backend Refactoring for DTO-based Upload
+- [ ] Task: Refactor `ProfilesController.Upload` to accept `IEnumerable<ProfileExcelDto>`.
+- [ ] Task: Update the `ExcelService` if needed, or simply handle the DTO mapping in the Controller/Service as appropriate.
+- [ ] Task: Write failing unit tests for the refactored Controller/Service (TDD - Red Phase).
+- [ ] Task: Implement the refactored logic and ensure tests pass (TDD - Green Phase).
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: Backend Refactoring for DTO-based Upload' (Protocol in workflow.md)
+
+## Phase 3: Frontend Implementation and Integration
+- [ ] Task: Update `FileUpload.tsx` to use the new Excel parsing utility.
+- [ ] Task: Implement client-side validation logic in the frontend.
+- [ ] Task: Modify the upload request to send the JSON payload to the refactored endpoint.
+- [ ] Task: Write failing unit tests for the updated `FileUpload` component (TDD - Red Phase).
+- [ ] Task: Implement the component changes and ensure tests pass (TDD - Green Phase).
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Frontend Implementation and Integration' (Protocol in workflow.md)
+
+## Phase 4: Final Integration Testing and Cleanup
+- [ ] Task: Run full integration tests to verify the end-to-end flow from Excel file selection to database persistence.
+- [ ] Task: Perform a final refactoring of any shared code between frontend and backend.
+- [ ] Task: Update the project documentation (if any) to reflect the architectural change.
+- [ ] Task: Conductor - User Manual Verification 'Phase 4: Final Integration Testing and Cleanup' (Protocol in workflow.md)

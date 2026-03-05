@@ -1,0 +1,8 @@
+{
+  "track_id": "excel_conversion_refactor_20260305",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-03-05T14:58:00Z",
+  "updated_at": "2026-03-05T14:58:00Z",
+  "description": "move the excel conversion out of the c# application into the web react application by using exceljs library to convert the imported file to the dto structure, and letting the ProfilesController receive a dto model instead of a file"
+}
