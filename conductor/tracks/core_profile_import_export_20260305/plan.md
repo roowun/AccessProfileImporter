@@ -35,11 +35,11 @@
     - [ ] Build a basic dashboard to show the results of the last upload.
 - [x] Task: Conductor - User Manual Verification 'Phase 3: User Interface Development' (Protocol in workflow.md) [88092f2]
 
-## Phase 4: Integration and Final Polish
+## Phase 4: Integration and Final Polish [checkpoint: 3bc9d88]
 - [x] Task: End-to-End Integration Testing [96f35ff]
     - [ ] Perform a full upload-to-database-to-download flow test.
     - [ ] Verify error handling for malformed files and database issues.
 - [x] Task: Final UI Polish and Documentation [c63fab0]
     - [ ] Ensure the UI aligns with the Product Guidelines.
     - [ ] Add basic documentation/help text within the application.
-- [~] Task: Conductor - User Manual Verification 'Phase 4: Integration and Final Polish' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 4: Integration and Final Polish' (Protocol in workflow.md) [3bc9d88]
