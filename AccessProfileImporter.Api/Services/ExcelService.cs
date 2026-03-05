@@ -5,30 +5,6 @@ namespace AccessProfileImporter.Api.Services;
 
 public class ExcelService : IExcelService
 {
-    public IEnumerable<ProfileExcelDto> ReadProfilesFromExcel(Stream excelStream)
-    {
-        var profiles = new List<ProfileExcelDto>();
-        using var workbook = new XLWorkbook(excelStream);
-        var worksheet = workbook.Worksheet(1);
-        var range = worksheet.RangeUsed();
-        if (range == null) return profiles;
-
-        var rows = range.RowsUsed().Skip(1); // Skip header
-
-        foreach (var row in rows)
-        {
-            profiles.Add(new ProfileExcelDto
-            {
-                Id = row.Cell(1).GetValue<int?>(),
-                Name = row.Cell(2).GetValue<string>(),
-                Description = row.Cell(3).GetValue<string>(),
-                ProfileId = row.Cell(4).GetValue<string>()
-            });
-        }
-
-        return profiles;
-    }
-
     public byte[] WriteProfilesToExcel(IEnumerable<ProfileExcelDto> profiles)
     {
         using var workbook = new XLWorkbook();
