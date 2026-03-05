@@ -36,10 +36,10 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 3: User Interface Development' (Protocol in workflow.md) [88092f2]
 
 ## Phase 4: Integration and Final Polish
-- [ ] Task: End-to-End Integration Testing
+- [x] Task: End-to-End Integration Testing [96f35ff]
     - [ ] Perform a full upload-to-database-to-download flow test.
     - [ ] Verify error handling for malformed files and database issues.
-- [ ] Task: Final UI Polish and Documentation
+- [~] Task: Final UI Polish and Documentation
     - [ ] Ensure the UI aligns with the Product Guidelines.
     - [ ] Add basic documentation/help text within the application.
 - [ ] Task: Conductor - User Manual Verification 'Phase 4: Integration and Final Polish' (Protocol in workflow.md)
