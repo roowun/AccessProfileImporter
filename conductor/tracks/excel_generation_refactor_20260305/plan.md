@@ -7,11 +7,11 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Backend Refactoring for JSON Export' (Protocol in workflow.md) 15b8612
 
 ## Phase 2: Frontend Implementation using ExcelJS
-- [ ] Task: Implement the client-side Excel generation utility using `exceljs` in `DownloadDashboard.tsx` or a new utility.
+- [x] Task: Implement the client-side Excel generation utility using `exceljs` in `DownloadDashboard.tsx` or a new utility. 706eb92
 - [ ] Task: Update the `DownloadDashboard.tsx` component to fetch JSON and trigger the export.
 - [ ] Task: Implement a loading spinner and success notification for the export process.
-- [ ] Task: Write failing unit tests for the updated `DownloadDashboard` component (TDD - Red Phase).
-- [ ] Task: Implement the component changes and ensure tests pass (TDD - Green Phase).
+- [x] Task: Write failing unit tests for the updated `DownloadDashboard` component (TDD - Red Phase). 2f3aa44
+- [x] Task: Implement the component changes and ensure tests pass (TDD - Green Phase). 706eb92
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Frontend Implementation using ExcelJS' (Protocol in workflow.md)
 
 ## Phase 3: Cleanup and Dependency Removal
