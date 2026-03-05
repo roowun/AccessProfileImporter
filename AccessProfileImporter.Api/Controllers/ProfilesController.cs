@@ -23,18 +23,13 @@ public class ProfilesController : ControllerBase
     }
 
     [HttpPost("upload")]
-    public async Task<IActionResult> Upload(IFormFile file)
+    public async Task<IActionResult> Upload([FromBody] IEnumerable<ProfileExcelDto> dtos)
     {
-        if (file == null || file.Length == 0)
-            return BadRequest("No file uploaded.");
-
-        if (!Path.GetExtension(file.FileName).Equals(".xlsx", StringComparison.OrdinalIgnoreCase))
-            return BadRequest("Invalid file format. Only .xlsx is supported.");
+        if (dtos == null || !dtos.Any())
+            return BadRequest("No profiles provided.");
 
         try
         {
-            using var stream = file.OpenReadStream();
-            var dtos = _excelService.ReadProfilesFromExcel(stream);
             var profiles = _mapper.Map<IEnumerable<Models.Profile>>(dtos);
 
             await _unitOfWork.Profiles.AddRangeAsync(profiles);

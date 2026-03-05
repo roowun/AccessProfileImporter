@@ -27,24 +27,22 @@ public class ProfilesControllerTests
     }
 
     [Fact]
-    public async Task Upload_Returns_Ok_When_File_Is_Valid()
+    public async Task Upload_Returns_Ok_When_Dtos_Are_Valid()
     {
         // Arrange
-        var fileMock = new Mock<IFormFile>();
-        fileMock.Setup(f => f.Length).Returns(100);
-        fileMock.Setup(f => f.FileName).Returns("test.xlsx");
-        fileMock.Setup(f => f.OpenReadStream()).Returns(new MemoryStream());
+        var dtos = new List<ProfileExcelDto> { 
+            new ProfileExcelDto { Id = 1, Name = "Test", Description = "Desc", ProfileId = "P1" } 
+        };
+        var profiles = new List<Api.Models.Profile> { 
+            new Api.Models.Profile { Id = 1, Name = "Test", Description = "Desc", ProfileId = "P1" } 
+        };
 
-        var dtos = new List<ProfileExcelDto> { new ProfileExcelDto() };
-        var profiles = new List<Api.Models.Profile> { new Api.Models.Profile() };
-
-        _excelServiceMock.Setup(s => s.ReadProfilesFromExcel(It.IsAny<Stream>())).Returns(dtos);
         _mapperMock.Setup(m => m.Map<IEnumerable<Api.Models.Profile>>(dtos)).Returns(profiles);
         _unitOfWorkMock.Setup(u => u.Profiles.AddRangeAsync(profiles)).Returns(Task.CompletedTask);
         _unitOfWorkMock.Setup(u => u.CompleteAsync()).ReturnsAsync(1);
 
         // Act
-        var result = await _controller.Upload(fileMock.Object);
+        var result = await _controller.Upload(dtos);
 
         // Assert
         var okResult = Assert.IsType<OkObjectResult>(result);
