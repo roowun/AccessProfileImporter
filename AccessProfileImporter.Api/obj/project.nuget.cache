@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "cwEDarp3otc=",
+  "success": true,
+  "projectFilePath": "C:\\Source\\Repos\\Nexus\\Nexus.Tools\\AccessProfileImporter\\AccessProfileImporter.Api\\AccessProfileImporter.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ruang\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\ruang\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
