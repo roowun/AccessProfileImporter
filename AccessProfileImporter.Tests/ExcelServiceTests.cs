@@ -44,4 +44,32 @@ public class ExcelServiceTests
         Assert.Equal("Test Description", result[0].Description);
         Assert.Equal("PROF-001", result[0].ProfileId);
     }
+
+    [Fact]
+    public void WriteProfilesToExcel_Returns_Valid_Excel_File()
+    {
+        // Arrange
+        var profiles = new List<ProfileExcelDto>
+        {
+            new ProfileExcelDto { Id = 1, Name = "Name 1", Description = "Desc 1", ProfileId = "P1" },
+            new ProfileExcelDto { Id = 2, Name = "Name 2", Description = "Desc 2", ProfileId = "P2" }
+        };
+
+        // Act
+        var result = _excelService.WriteProfilesToExcel(profiles);
+
+        // Assert
+        Assert.NotNull(result);
+        Assert.True(result.Length > 0);
+
+        using var stream = new MemoryStream(result);
+        using var workbook = new XLWorkbook(stream);
+        var worksheet = workbook.Worksheet(1);
+        
+        Assert.Equal("Id", worksheet.Cell(1, 1).Value.ToString());
+        Assert.Equal(1, worksheet.Cell(2, 1).GetValue<int>());
+        Assert.Equal("Name 1", worksheet.Cell(2, 2).GetValue<string>());
+        Assert.Equal(2, worksheet.Cell(3, 1).GetValue<int>());
+        Assert.Equal("Name 2", worksheet.Cell(3, 2).GetValue<string>());
+    }
 }
