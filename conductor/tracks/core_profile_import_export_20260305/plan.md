@@ -15,7 +15,7 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Project Scaffolding and Infrastructure' (Protocol in workflow.md) [b60007d]
 
 ## Phase 2: Excel Processing Logic
-- [ ] Task: Implement Excel Upload Service
+- [~] Task: Implement Excel Upload Service
     - [ ] Write tests for the Excel upload and validation logic.
     - [ ] Implement the service using ClosedXML or EPPlus to read `.xlsx` files.
     - [ ] Integrate with the Unit of Work to save profiles to the database.
