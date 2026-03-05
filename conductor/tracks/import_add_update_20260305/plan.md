@@ -17,5 +17,5 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 2: Frontend UI Updates' (Protocol in workflow.md) 03bfefb
 
 ## Phase 3: Integration and End-to-End Testing
-- [ ] Task: Update existing integration tests (e.g., in `IntegrationTests.cs`) to reflect the new API response and verify the Add/Update behavior against an in-memory database.
-- [ ] Task: Conductor - User Manual Verification 'Phase 3: Integration and End-to-End Testing' (Protocol in workflow.md)
+- [x] Task: Update existing integration tests (e.g., in `IntegrationTests.cs`) to reflect the new API response and verify the Add/Update behavior against an in-memory database. f6ffe47
+- [~] Task: Conductor - User Manual Verification 'Phase 3: Integration and End-to-End Testing' (Protocol in workflow.md)
