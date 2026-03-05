@@ -22,5 +22,5 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-- [~] **Track: extend the upload method to compare the existing data in the database to the newly imported file and if the IDs match, update the record instead of adding**
-*Link: [./tracks/import_add_update_20260305/](./tracks/import_add_update_20260305/)*
+- [x] **Track: extend the upload method to compare the existing data in the database to the newly imported file and if the IDs match, update the record instead of adding**
+*Link: [./tracks/import_add_update_20260305/](./import_add_update_20260305/)*
