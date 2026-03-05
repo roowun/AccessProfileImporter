@@ -35,7 +35,7 @@ public class ProfilesController : ControllerBase
         {
             using var stream = file.OpenReadStream();
             var dtos = _excelService.ReadProfilesFromExcel(stream);
-            var profiles = _mapper.Map<IEnumerable<Profile>>(dtos);
+            var profiles = _mapper.Map<IEnumerable<Models.Profile>>(dtos);
 
             await _unitOfWork.Profiles.AddRangeAsync(profiles);
             await _unitOfWork.CompleteAsync();

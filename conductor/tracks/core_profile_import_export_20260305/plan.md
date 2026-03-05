@@ -29,11 +29,11 @@
     - [ ] Write tests for the React upload component.
     - [ ] Build a simple UI for selecting and uploading Excel files.
     - [ ] Implement progress/status feedback for the upload.
-- [~] Task: Create Download and Status Dashboard
+- [x] Task: Create Download and Status Dashboard [fe96e0f]
     - [ ] Write tests for the download and dashboard components.
     - [ ] Add a button to trigger the Excel export.
     - [ ] Build a basic dashboard to show the results of the last upload.
-- [ ] Task: Conductor - User Manual Verification 'Phase 3: User Interface Development' (Protocol in workflow.md)
+- [~] Task: Conductor - User Manual Verification 'Phase 3: User Interface Development' (Protocol in workflow.md)
 
 ## Phase 4: Integration and Final Polish
 - [ ] Task: End-to-End Integration Testing
