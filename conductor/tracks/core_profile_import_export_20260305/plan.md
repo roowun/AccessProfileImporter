@@ -25,7 +25,7 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 2: Excel Processing Logic' (Protocol in workflow.md) [be28ae0]
 
 ## Phase 3: User Interface Development
-- [ ] Task: Create File Upload Component
+- [~] Task: Create File Upload Component
     - [ ] Write tests for the React upload component.
     - [ ] Build a simple UI for selecting and uploading Excel files.
     - [ ] Implement progress/status feedback for the upload.
