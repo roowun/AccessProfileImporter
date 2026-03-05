@@ -8,10 +8,10 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Frontend Setup and Library Integration' (Protocol in workflow.md) 970c6b5
 
 ## Phase 2: Backend Refactoring for DTO-based Upload
-- [ ] Task: Refactor `ProfilesController.Upload` to accept `IEnumerable<ProfileExcelDto>`.
+- [x] Task: Refactor `ProfilesController.Upload` to accept `IEnumerable<ProfileExcelDto>`. 13e4c3c
 - [ ] Task: Update the `ExcelService` if needed, or simply handle the DTO mapping in the Controller/Service as appropriate.
-- [ ] Task: Write failing unit tests for the refactored Controller/Service (TDD - Red Phase).
-- [ ] Task: Implement the refactored logic and ensure tests pass (TDD - Green Phase).
+- [x] Task: Write failing unit tests for the refactored Controller/Service (TDD - Red Phase). 13e4c3c
+- [x] Task: Implement the refactored logic and ensure tests pass (TDD - Green Phase). 13e4c3c
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Backend Refactoring for DTO-based Upload' (Protocol in workflow.md)
 
 ## Phase 3: Frontend Implementation and Integration
