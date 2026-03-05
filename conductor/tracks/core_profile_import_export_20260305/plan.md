@@ -39,7 +39,7 @@
 - [x] Task: End-to-End Integration Testing [96f35ff]
     - [ ] Perform a full upload-to-database-to-download flow test.
     - [ ] Verify error handling for malformed files and database issues.
-- [~] Task: Final UI Polish and Documentation
+- [x] Task: Final UI Polish and Documentation [c63fab0]
     - [ ] Ensure the UI aligns with the Product Guidelines.
     - [ ] Add basic documentation/help text within the application.
-- [ ] Task: Conductor - User Manual Verification 'Phase 4: Integration and Final Polish' (Protocol in workflow.md)
+- [~] Task: Conductor - User Manual Verification 'Phase 4: Integration and Final Polish' (Protocol in workflow.md)
