@@ -27,12 +27,40 @@ public class ProfilesController : ControllerBase
 
         try
         {
-            var profiles = _mapper.Map<IEnumerable<Models.Profile>>(dtos);
+            int addedCount = 0;
+            int updatedCount = 0;
 
-            await _unitOfWork.Profiles.AddRangeAsync(profiles);
+            var idsToUpdate = dtos.Where(d => d.Id.HasValue && d.Id.Value > 0).Select(d => d.Id!.Value).Distinct().ToList();
+            var existingProfiles = (await _unitOfWork.Profiles.FindAsync(p => idsToUpdate.Contains(p.Id)))
+                                    .ToDictionary(p => p.Id);
+
+            foreach (var dto in dtos)
+            {
+                Models.Profile? existingProfile = null;
+                if (dto.Id.HasValue && existingProfiles.TryGetValue(dto.Id.Value, out existingProfile))
+                {
+                    // Update existing
+                    _mapper.Map(dto, existingProfile);
+                    _unitOfWork.Profiles.Update(existingProfile);
+                    updatedCount++;
+                }
+                else
+                {
+                    // Add new
+                    var newProfile = _mapper.Map<Models.Profile>(dto);
+                    await _unitOfWork.Profiles.AddAsync(newProfile);
+                    addedCount++;
+                }
+            }
+
             await _unitOfWork.CompleteAsync();
 
-            return Ok(new { count = profiles.Count(), message = "Profiles uploaded successfully." });
+            return Ok(new 
+            { 
+                addedCount, 
+                updatedCount, 
+                message = $"Import completed. Added: {addedCount}, Updated: {updatedCount}." 
+            });
         }
         catch (Exception ex)
         {
