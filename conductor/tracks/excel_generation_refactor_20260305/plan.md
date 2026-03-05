@@ -23,6 +23,6 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 3: Cleanup and Dependency Removal' (Protocol in workflow.md) 20d1f20
 
 ## Phase 4: Final Integration Testing
-- [ ] Task: Run full integration tests to verify the end-to-end flow from database to Excel file download.
-- [ ] Task: Perform a final refactoring of shared DTO definitions between frontend and backend.
+- [x] Task: Run full integration tests to verify the end-to-end flow from database to Excel file download. dc46483
+- [x] Task: Perform a final refactoring of shared DTO definitions between frontend and backend. dc46483
 - [ ] Task: Conductor - User Manual Verification 'Phase 4: Final Integration Testing' (Protocol in workflow.md)
