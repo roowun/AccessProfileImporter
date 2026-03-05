@@ -1,6 +1,6 @@
 # Implementation Plan: Core Profile Import and Export
 
-## Phase 1: Project Scaffolding and Infrastructure
+## Phase 1: Project Scaffolding and Infrastructure [checkpoint: b60007d]
 - [x] Task: Initialize ASP.NET Core Web API and React Project [b486977]
     - [ ] Create a new ASP.NET Core Web API project.
     - [ ] Initialize a React project (using Vite) within the solution.
@@ -12,7 +12,7 @@
 - [x] Task: Configure AutoMapper [e293c05]
     - [ ] Define the mapping between `ProfileExcelDto` and the `Profile` model.
     - [ ] Register AutoMapper in the dependency injection container.
-- [~] Task: Conductor - User Manual Verification 'Phase 1: Project Scaffolding and Infrastructure' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 1: Project Scaffolding and Infrastructure' (Protocol in workflow.md) [b60007d]
 
 ## Phase 2: Excel Processing Logic
 - [ ] Task: Implement Excel Upload Service
