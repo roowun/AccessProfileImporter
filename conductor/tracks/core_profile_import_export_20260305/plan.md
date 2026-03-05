@@ -19,10 +19,10 @@
     - [ ] Write tests for the Excel upload and validation logic.
     - [ ] Implement the service using ClosedXML or EPPlus to read `.xlsx` files.
     - [ ] Integrate with the Unit of Work to save profiles to the database.
-- [~] Task: Implement Excel Download Service
+- [x] Task: Implement Excel Download Service [d096b8e]
     - [ ] Write tests for the Excel generation logic.
     - [ ] Implement the service to export profiles from the database to an `.xlsx` file.
-- [ ] Task: Conductor - User Manual Verification 'Phase 2: Excel Processing Logic' (Protocol in workflow.md)
+- [~] Task: Conductor - User Manual Verification 'Phase 2: Excel Processing Logic' (Protocol in workflow.md)
 
 ## Phase 3: User Interface Development
 - [ ] Task: Create File Upload Component
