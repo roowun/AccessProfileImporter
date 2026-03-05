@@ -51,7 +51,7 @@ const FileUpload: React.FC = () => {
 
       if (response.ok) {
         const result = await response.json();
-        setStatus(`Successfully uploaded ${result.count} profiles.`);
+        setStatus(`Successfully uploaded! Added: ${result.addedCount}, Updated: ${result.updatedCount}`);
       } else {
         const error = await response.text();
         setStatus(`Upload failed: ${error}`);
