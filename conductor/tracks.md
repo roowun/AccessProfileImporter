@@ -10,5 +10,5 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-- [~] **Track: move the excel conversion out of the c# application into the web react application by using exceljs library to convert the imported file to the dto structure, and letting the ProfilesController receive a dto model instead of a file**
+- [x] **Track: move the excel conversion out of the c# application into the web react application by using exceljs library to convert the imported file to the dto structure, and letting the ProfilesController receive a dto model instead of a file**
 *Link: [./tracks/excel_conversion_refactor_20260305/](./tracks/excel_conversion_refactor_20260305/)*
