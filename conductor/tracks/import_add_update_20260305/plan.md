@@ -16,6 +16,6 @@
 - [x] Task: Implement the UI changes and ensure component tests pass (TDD - Green Phase). 01da4e7
 - [x] Task: Conductor - User Manual Verification 'Phase 2: Frontend UI Updates' (Protocol in workflow.md) 03bfefb
 
-## Phase 3: Integration and End-to-End Testing
+## Phase 3: Integration and End-to-End Testing [checkpoint: 17aa8cb]
 - [x] Task: Update existing integration tests (e.g., in `IntegrationTests.cs`) to reflect the new API response and verify the Add/Update behavior against an in-memory database. f6ffe47
-- [~] Task: Conductor - User Manual Verification 'Phase 3: Integration and End-to-End Testing' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 3: Integration and End-to-End Testing' (Protocol in workflow.md) 17aa8cb
