@@ -4,3 +4,9 @@ export type ProfileExcelDto = {
   description: string;
   profileId: string;
 }
+
+export type ImportResponse = {
+  addedCount: number;
+  updatedCount: number;
+  message: string;
+}
