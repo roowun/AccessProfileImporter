@@ -2,9 +2,9 @@
 
 ## Phase 1: Frontend Setup and Library Integration
 - [x] Task: Install `exceljs` library in the React project. 2bb5d8b
-- [ ] Task: Create a new utility function for Excel parsing using `exceljs` in the frontend.
-- [ ] Task: Write unit tests for the Excel parsing utility function (TDD - Red Phase).
-- [ ] Task: Implement the Excel parsing utility function (TDD - Green Phase).
+- [x] Task: Create a new utility function for Excel parsing using `exceljs` in the frontend. f2354d3
+- [x] Task: Write unit tests for the Excel parsing utility function (TDD - Red Phase). f2354d3
+- [x] Task: Implement the Excel parsing utility function (TDD - Green Phase). f2354d3
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Frontend Setup and Library Integration' (Protocol in workflow.md)
 
 ## Phase 2: Backend Refactoring for DTO-based Upload
