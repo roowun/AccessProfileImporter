@@ -16,5 +16,5 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-- [ ] **Track: Now do the same for the download, let the controller send the dto to the react app, and let the react app export to excel using ExcelJs. Clean up and remove the ExcelService files in the api project that should no longer be needed**
+- [~] **Track: Now do the same for the download, let the controller send the dto to the react app, and let the react app export to excel using ExcelJs. Clean up and remove the ExcelService files in the api project that should no longer be needed**
 *Link: [./tracks/excel_generation_refactor_20260305/](./tracks/excel_generation_refactor_20260305/)*
