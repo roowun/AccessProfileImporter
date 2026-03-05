@@ -4,5 +4,5 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-- [~] **Track: Build core profile import and export functionality**
+- [x] **Track: Build core profile import and export functionality**
   *Link: [./tracks/core_profile_import_export_20260305/](./tracks/core_profile_import_export_20260305/)*
