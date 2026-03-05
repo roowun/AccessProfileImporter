@@ -1,7 +1,6 @@
 using AccessProfileImporter.Api.Data;
 using AccessProfileImporter.Api.Dtos;
 using AccessProfileImporter.Api.Models;
-using AccessProfileImporter.Api.Services;
 using AutoMapper;
 using Microsoft.AspNetCore.Mvc;
 
@@ -12,13 +11,11 @@ namespace AccessProfileImporter.Api.Controllers;
 public class ProfilesController : ControllerBase
 {
     private readonly IUnitOfWork _unitOfWork;
-    private readonly IExcelService _excelService;
     private readonly IMapper _mapper;
 
-    public ProfilesController(IUnitOfWork unitOfWork, IExcelService excelService, IMapper mapper)
+    public ProfilesController(IUnitOfWork unitOfWork, IMapper mapper)
     {
         _unitOfWork = unitOfWork;
-        _excelService = excelService;
         _mapper = mapper;
     }
 

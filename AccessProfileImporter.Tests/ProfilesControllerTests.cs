@@ -2,7 +2,6 @@ using AccessProfileImporter.Api.Controllers;
 using AccessProfileImporter.Api.Data;
 using AccessProfileImporter.Api.Dtos;
 using AccessProfileImporter.Api.Models;
-using AccessProfileImporter.Api.Services;
 using AutoMapper;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
@@ -14,16 +13,14 @@ namespace AccessProfileImporter.Tests;
 public class ProfilesControllerTests
 {
     private readonly Mock<IUnitOfWork> _unitOfWorkMock;
-    private readonly Mock<IExcelService> _excelServiceMock;
     private readonly Mock<IMapper> _mapperMock;
     private readonly ProfilesController _controller;
 
     public ProfilesControllerTests()
     {
         _unitOfWorkMock = new Mock<IUnitOfWork>();
-        _excelServiceMock = new Mock<IExcelService>();
         _mapperMock = new Mock<IMapper>();
-        _controller = new ProfilesController(_unitOfWorkMock.Object, _excelServiceMock.Object, _mapperMock.Object);
+        _controller = new ProfilesController(_unitOfWorkMock.Object, _mapperMock.Object);
     }
 
     [Fact]

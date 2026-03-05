@@ -1,5 +1,4 @@
 using AccessProfileImporter.Api.Data;
-using AccessProfileImporter.Api.Services;
 using AccessProfileImporter.Api.Mappings;
 using Microsoft.EntityFrameworkCore;
 using AutoMapper;
@@ -22,7 +21,6 @@ builder.Services.AddDbContext<AppDbContext>(options =>
         }));
 
 builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
-builder.Services.AddScoped<IExcelService, ExcelService>();
 builder.Services.AddAutoMapper(cfg => {
     cfg.AddProfile<MappingProfile>();
 });

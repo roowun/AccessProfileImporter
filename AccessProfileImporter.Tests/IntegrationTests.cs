@@ -1,10 +1,8 @@
 using AccessProfileImporter.Api.Data;
 using AccessProfileImporter.Api.Dtos;
-using AccessProfileImporter.Api.Services;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging.Abstractions;
 using Xunit;
-using ClosedXML.Excel;
 
 namespace AccessProfileImporter.Tests;
 
@@ -20,7 +18,6 @@ public class IntegrationTests
 
         using var context = new AppDbContext(options);
         var unitOfWork = new UnitOfWork(context);
-        var excelService = new ExcelService();
         var config = new AutoMapper.MapperConfiguration(cfg => {
             cfg.AddProfile<Api.Mappings.MappingProfile>();
         }, NullLoggerFactory.Instance);
@@ -42,17 +39,13 @@ public class IntegrationTests
         Assert.Single(dbProfiles);
         Assert.Equal("Flow 1", dbProfiles.First().Name);
 
-        // 5. Simulate Download (Get -> Map -> Write)
+        // 5. Simulate Download (Get -> Map)
         var allProfiles = await unitOfWork.Profiles.GetAllAsync();
-        var downloadDtos = mapper.Map<IEnumerable<ProfileExcelDto>>(allProfiles);
-        var downloadBytes = excelService.WriteProfilesToExcel(downloadDtos);
+        var downloadDtos = mapper.Map<IEnumerable<ProfileExcelDto>>(allProfiles).ToList();
 
-        // 6. Verify Downloaded data by reading it manually
-        using var downloadStream = new MemoryStream(downloadBytes);
-        using var workbook = new XLWorkbook(downloadStream);
-        var worksheet = workbook.Worksheet(1);
-        
-        Assert.Equal("Flow 1", worksheet.Cell(2, 2).GetValue<string>());
-        Assert.Equal("P101", worksheet.Cell(2, 4).GetValue<string>());
+        // 6. Verify Downloaded data
+        Assert.Single(downloadDtos);
+        Assert.Equal("Flow 1", downloadDtos[0].Name);
+        Assert.Equal("P101", downloadDtos[0].ProfileId);
     }
 }
