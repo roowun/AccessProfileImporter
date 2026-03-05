@@ -1,5 +1,6 @@
 import './App.css'
 import FileUpload from './components/FileUpload'
+import DownloadDashboard from './components/DownloadDashboard'
 
 function App() {
   return (
@@ -9,6 +10,7 @@ function App() {
       </header>
       <main className="container">
         <FileUpload />
+        <DownloadDashboard />
       </main>
     </div>
   )
