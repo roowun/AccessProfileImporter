@@ -9,7 +9,7 @@
 
 ## Phase 2: Backend Refactoring for DTO-based Upload
 - [x] Task: Refactor `ProfilesController.Upload` to accept `IEnumerable<ProfileExcelDto>`. 13e4c3c
-- [ ] Task: Update the `ExcelService` if needed, or simply handle the DTO mapping in the Controller/Service as appropriate.
+- [x] Task: Update the `ExcelService` if needed, or simply handle the DTO mapping in the Controller/Service as appropriate. 49d8a79
 - [x] Task: Write failing unit tests for the refactored Controller/Service (TDD - Red Phase). 13e4c3c
 - [x] Task: Implement the refactored logic and ensure tests pass (TDD - Green Phase). 13e4c3c
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Backend Refactoring for DTO-based Upload' (Protocol in workflow.md)
