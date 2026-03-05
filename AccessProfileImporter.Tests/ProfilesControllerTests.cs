@@ -50,23 +50,21 @@ public class ProfilesControllerTests
     }
 
     [Fact]
-    public async Task Download_Returns_File_Result()
+    public async Task Download_Returns_Ok_With_Dtos()
     {
         // Arrange
         var profiles = new List<Api.Models.Profile> { new Api.Models.Profile() };
         var dtos = new List<ProfileExcelDto> { new ProfileExcelDto() };
-        var excelData = new byte[] { 1, 2, 3 };
 
         _unitOfWorkMock.Setup(u => u.Profiles.GetAllAsync()).ReturnsAsync(profiles);
         _mapperMock.Setup(m => m.Map<IEnumerable<ProfileExcelDto>>(profiles)).Returns(dtos);
-        _excelServiceMock.Setup(s => s.WriteProfilesToExcel(dtos)).Returns(excelData);
 
         // Act
         var result = await _controller.Download();
 
         // Assert
-        var fileResult = Assert.IsType<FileContentResult>(result);
-        Assert.Equal("application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", fileResult.ContentType);
-        Assert.Equal("Profiles.xlsx", fileResult.FileDownloadName);
+        var okResult = Assert.IsType<OkObjectResult>(result);
+        var returnedDtos = Assert.IsAssignableFrom<IEnumerable<ProfileExcelDto>>(okResult.Value);
+        Assert.Single(returnedDtos);
     }
 }

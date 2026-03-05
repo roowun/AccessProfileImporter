@@ -50,9 +50,8 @@ public class ProfilesController : ControllerBase
         {
             var profiles = await _unitOfWork.Profiles.GetAllAsync();
             var dtos = _mapper.Map<IEnumerable<ProfileExcelDto>>(profiles);
-            var excelData = _excelService.WriteProfilesToExcel(dtos);
-
-            return File(excelData, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "Profiles.xlsx");
+            
+            return Ok(dtos);
         }
         catch (Exception ex)
         {
