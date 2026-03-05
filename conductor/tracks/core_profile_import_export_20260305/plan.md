@@ -9,7 +9,7 @@
     - [ ] Define the `Profile` data model based on the DTO.
     - [ ] Create the `DbContext` and configure the connection string for SQL Server (LocalDB).
     - [ ] Implement the Unit of Work and Repository patterns.
-- [ ] Task: Configure AutoMapper
+- [~] Task: Configure AutoMapper
     - [ ] Define the mapping between `ProfileExcelDto` and the `Profile` model.
     - [ ] Register AutoMapper in the dependency injection container.
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Project Scaffolding and Infrastructure' (Protocol in workflow.md)
