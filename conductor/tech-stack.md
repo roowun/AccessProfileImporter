@@ -12,7 +12,7 @@
 ## Libraries & Tools
 - **ORM:** Entity Framework Core (for data persistence).
 - **Mapping:** AutoMapper (to map Excel DTOs to internal Models).
-- **Excel Processing:** exceljs (Client-side parsing), ClosedXML (Server-side writing/export).
+- **Excel Processing:** exceljs (Client-side parsing and generation/export).
 - **Testing:** Vitest (Frontend), xUnit (Backend).
 - **Dependency Injection:** Built-in .NET Core DI container.
 

@@ -18,7 +18,7 @@ AccessProfileImporter is a specialized C# web application designed for technical
 
 ## Core Features
 ### 1. Excel File Operations
-- **Upload:** Upload Excel files (.xlsx) containing structured data.
+- **Upload:** Upload Excel files (.xlsx) containing structured data. The system automatically determines whether to add a new record or update an existing one based on the database ID.
 - **Download:** Download data from the system into an Excel file.
 - **Validation:** Basic validation of columns (Id, Name, Description, ProfileId) during the upload process.
 
@@ -35,6 +35,6 @@ AccessProfileImporter is a specialized C# web application designed for technical
 - **Framework:** ASP.NET Core (Latest)
 - **ORM:** Entity Framework Core
 - **Database:** SQL Server
-- **Excel Library:** exceljs (Client-side parsing), ClosedXML (Server-side generation)
+- **Excel Library:** exceljs (Client-side parsing and generation)
 - **Mapper:** AutoMapper
 - **Patterns:** Unit of Work, Repository (implied by UoW)
